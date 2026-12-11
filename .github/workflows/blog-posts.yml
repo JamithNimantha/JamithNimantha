@@ -1,0 +1,23 @@
+# Keeps the "Latest writing" list in README.md in step with jamith.com's RSS feed
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: '30 1 * * *' # every day, 07:00 in Sri Lanka
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: 'https://jamith.com/rss.xml'
+          max_post_count: 5
+          commit_message: 'Update the latest blog posts'
+          committer_username: 'github-actions[bot]'
+          committer_email: '41898282+github-actions[bot]@users.noreply.github.com'

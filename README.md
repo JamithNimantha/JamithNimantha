@@ -88,11 +88,11 @@ Have a project in mind? [Book a free 30-minute call](https://calendar.app.google
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Trying to speed up an old Android phone with ADB](https://jamith.com/writing/speed-up-old-android-phone-adb)
 - [Turning bank SMS into a budget](https://jamith.com/writing/bank-sms-into-a-budget)
 - [Taking the ad apps off my TV stick with ADB](https://jamith.com/writing/debloat-android-tv-stick-adb)
 - [The smaller model won](https://jamith.com/writing/smaller-model-won-financial-ner)
 - [Where my disk space went on Proxmox](https://jamith.com/writing/free-disk-space-on-proxmox)
-- [Google called my own login page phishing](https://jamith.com/writing/google-flagged-my-home-lab-login-page)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day from my blog's feed. [All posts →](https://jamith.com/writing)</sub>

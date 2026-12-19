@@ -88,11 +88,11 @@ Have a project in mind? [Book a free 30-minute call](https://calendar.app.google
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Resize a photo to fit a KB limit on a form](https://jamith.com/writing/resize-photo-to-kb-limit)
 - [Convert iPhone HEIC photos to JPG without uploading them](https://jamith.com/writing/convert-heic-to-jpg-without-uploading)
 - [Trying to speed up an old Android phone with ADB](https://jamith.com/writing/speed-up-old-android-phone-adb)
 - [Turning bank SMS into a budget](https://jamith.com/writing/bank-sms-into-a-budget)
 - [Taking the ad apps off my TV stick with ADB](https://jamith.com/writing/debloat-android-tv-stick-adb)
-- [The smaller model won](https://jamith.com/writing/smaller-model-won-financial-ner)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day from my blog's feed. [All posts →](https://jamith.com/writing)</sub>

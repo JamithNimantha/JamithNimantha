@@ -88,11 +88,11 @@ Have a project in mind? [Book a free 30-minute call](https://calendar.app.google
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Count Words in Text, a File or a Script &lpar;wc, Python, JavaScript&rpar;](https://jamith.com/writing/count-words-in-a-file-or-string)
+- [My Docker VM froze at midnight, and the missing swap file was why](https://jamith.com/writing/proxmox-vm-froze-out-of-memory-add-swap)
+- [Starlink review from rural Sri Lanka: why I left SLT 4G, what it costs, and the downsides](https://jamith.com/writing/starlink-review-rural-sri-lanka-after-slt-4g-outage)
 - [How to check a used hard drive or SSD before you buy it](https://jamith.com/writing/check-used-hard-drive-ssd-before-buying)
 - [How to Find All Subdomains of a Domain &lpar;Online, CLI and Python&rpar;](https://jamith.com/writing/find-all-subdomains-of-a-domain)
-- [Set up my free Angular portfolio template](https://jamith.com/writing/free-angular-portfolio-template)
-- [Jellyfin 12.4 emptied my library. What happened, and my upgrade routine now](https://jamith.com/writing/jellyfin-upgrade-emptied-my-library-rollback-proxmox)
-- [A contact form and email alerts with Cloudflare](https://jamith.com/writing/cloudflare-email-contact-form-and-alerts)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day from my blog's feed. [All posts →](https://jamith.com/writing)</sub>

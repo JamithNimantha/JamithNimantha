@@ -88,11 +88,11 @@ Have a project in mind? [Book a free 30-minute call](https://calendar.app.google
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Count LLM Tokens in Code &lpar;tiktoken and the Claude API&rpar;](https://jamith.com/writing/count-llm-tokens-programmatically)
+- [My Proxmox server keeps restarting by itself. What I know so far](https://jamith.com/writing/proxmox-node-reboots-by-itself-what-i-know)
+- [USB stick or network coordinator? Choosing a Zigbee radio for Home Assistant on Proxmox](https://jamith.com/writing/zigbee-usb-stick-or-network-coordinator-home-assistant-proxmox)
 - [How to Count Words in Text, a File or a Script &lpar;wc, Python, JavaScript&rpar;](https://jamith.com/writing/count-words-in-a-file-or-string)
 - [My Docker VM froze at midnight, and the missing swap file was why](https://jamith.com/writing/proxmox-vm-froze-out-of-memory-add-swap)
-- [Starlink review from rural Sri Lanka: why I left SLT 4G, what it costs, and the downsides](https://jamith.com/writing/starlink-review-rural-sri-lanka-after-slt-4g-outage)
-- [How to check a used hard drive or SSD before you buy it](https://jamith.com/writing/check-used-hard-drive-ssd-before-buying)
-- [How to Find All Subdomains of a Domain &lpar;Online, CLI and Python&rpar;](https://jamith.com/writing/find-all-subdomains-of-a-domain)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day from my blog's feed. [All posts →](https://jamith.com/writing)</sub>

@@ -88,11 +88,11 @@ Have a project in mind? [Book a free 30-minute call](https://calendar.app.google
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Check a used PC before you pay: my free script](https://jamith.com/writing/check-a-used-pc-before-you-pay-free-script)
 - [I blocked one scraper, then my own readers](https://jamith.com/writing/i-blocked-a-scraper-then-my-own-readers)
 - [An AI agent that can read my money but not change it](https://jamith.com/writing/read-only-mcp-server-for-personal-finance)
 - [Moving my app off Docker Desktop to a home server. Build on the Mac, send the image over SSH](https://jamith.com/writing/move-app-off-docker-desktop-deploy-to-home-vm)
 - [Why I built a free resume checker](https://jamith.com/writing/why-i-built-a-free-resume-checker)
-- [How to Count LLM Tokens in Code &lpar;tiktoken and the Claude API&rpar;](https://jamith.com/writing/count-llm-tokens-programmatically)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Updated every day from my blog's feed. [All posts →](https://jamith.com/writing)</sub>
